@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+    <h1>Novell services login</h1>
+
+      <div class="form-group">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username">
+      </div>
+      <br>
+
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+      </div>
+      <br>
+      <div class="form-group">
+        <label for="city">City of Employment:</label>
+        <input type="text" id="city" name="city">
+      </div>
+      <br>
+      <div class="form-group">
+        <label for="server">Web server:</label>
+        <select id="server" name="server">
+          <option>-- Choose a server --</option>
+          <option>Server 1</option>
+          <option>Server 2</option>
+          <option>Server 3</option>
+        </select>
+      </div>
+      <br>
+
+      <div class="form-group">
+        <label>Please specify your role:</label>
+        <div class="role-group">
+          <label><input type="radio" name="role" value="admin"> Admin</label>
+          <label><input type="radio" name="role" value="engineer"> Engineer</label>
+          <label><input type="radio" name="role" value="manager"> Manager</label>
+          <label><input type="radio" name="role" value="guest"> Guest</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Single Sign-on to the following:</label>
+        <div class="sso-group">
+          <label><input type="checkbox" name="sso" value="mail"> Mail</label>
+          <label><input type="checkbox" name="sso" value="payroll"> Payroll</label>
+          <label><input type="checkbox" name="sso" value="self-service"> Self-service</label>
+        </div>
+        <br>
+      </div>
+
+      <div class="buttons">
+        <input type="submit" value="Login">
+        <input type="reset" value="Reset">
+      </div>
+    </form>
+
+    </div>
+  </div>
+</body>
+</html>

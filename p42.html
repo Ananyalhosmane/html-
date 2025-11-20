@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Form</title>
+  <style>
+    fieldset {
+      margin-bottom: 20px;
+      padding: 20px;
+      border: 1px solid grey;
+    }
+
+    legend {
+      font-weight: bold;
+    }
+
+    label {
+      display: inline-block;
+      width: 100px;
+      margin: 5px 0;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea {
+      width: 30%;
+      padding: 5px;
+    }
+
+    .radio-group {
+      margin: 5px 0 15px 0;
+    }
+
+    .radio-group label {
+      width: auto;
+      margin-right: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .buy-button {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Write a program to create html form</h2>
+  <fieldset><div>
+    <legend>Your details</legend>
+    <label>1. Name</label>
+    <input type="text" placeholder="First and last name"><br>
+
+    <label>2. Email</label>
+    <input type="email" placeholder="example@domain.com"><br>
+
+    <label>3. Phone</label>
+    <input type="tel" placeholder="Eg. +447500000000"><br>
+  </div>
+  </fieldset>
+
+  <fieldset>
+    <div>
+    <legend>Delivery address</legend>
+    <label>1. Address</label>
+    <textarea rows="2" cols="30"></textarea><br>
+
+    <label>2. Post code</label>
+    <input type="text"><br>
+
+    <label>3. Country</label>
+    <input type="text"><br>
+  </div>
+</fieldset>
+  
+  <fieldset><div>
+    <legend>Card details</legend>
+    
+    <label>1. Card type</label><br>
+    <div class="radio-group">
+      <label><input type="radio" name="card"> 1. VISA</label>
+      <label><input type="radio" name="card"> 2. AmEx</label>
+      <label><input type="radio" name="card"> 3. Mastercard</label>
+    </div>
+
+    <label>2. Card number</label>
+    <input type="text"><br>
+
+    <label>3. Security code</label>
+    <input type="text"><br>
+
+    <label>4. Name on card</label>
+    <input type="text" placeholder="Exact name as on the card"><br>
+     <div class="buy-button">
+    <button>Buy it!</button>
+  </div></fieldset> 
+  </div></fieldset>
+</body>
+</html>

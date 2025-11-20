@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>modal dialog</h1>
+    <button id="showBtn" class="show">Show Button</button>
+
+    <dialog id="alertBox">
+        <button id="cls">Close</button>
+        <div>
+            <h3>Are you sure to delete user?</h3>
+            <div>
+                <button class="show">yes</button>
+                <button class="close">close</button>
+            </div>
+        </div>
+    </dialog>
+
+    <script>
+         let dlg = document.getElementById("alertBox")
+
+         document.getElementById("showAlert").onclick = function() {
+            dlg.show();
+         };
+         document.getElementById("cls").onclick = function() {
+            dlg.close();
+         };
+    </script>
+</body>
+</html>

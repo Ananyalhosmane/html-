@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Check box</h1>
+    <form actions="">
+        <label for="">
+            <input type="checkbox" name="agree" id="agree"> I agree the terms and conditions
+        </label>
+    </form>
+
+    <h1 id="output"></h1>
+    <script>
+        let agr = document.getElementById("agree")
+        let out = document.getElementalById("output")
+
+        agr.onchange = function(){
+            out.innerText = agr.checked;
+        }
+    </script>
+</body>
+</html>

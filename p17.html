@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>html form elements</h1>
+
+    <!-- form , fieldset,legend(optional tags) ,label ,input,textarea,select
+       action attribute -> server path/ url address / server file path
+       method => get -> data is visible in url address
+                post -> data is hidden
+                
+        encrypt =
+            application/x-www-form-urlrncoded (dfefault encryption type)
+            multipart/form-data (only for input type file)
+            
+        autocomplete= on => clear the browser history
+                    off => clear the browser history(autofill data)-->
+        
+
+    <form action=""method=""enctype=""autocomplete="">
+        <fieldset>
+            <legend>loginform </legend>
+            <label for="user">username</label>
+            <input type="text" name="user" id="user" required value="admin" readonly>
+             <br><br>
+            <label for="">Password</label>     
+            <input  type="password" name="pas" id="'pas" placeholder="min 6 character" required>
+            <br><br>
+
+            <input type="submit" value ="register">
+            <input type="reset"  value ="reset form">
+        </fieldset>
+    </form>
+</body>
+</html>
+<!-- 
+   form tags
+               fieldset-> create the border line around the form
+               legend -> add the title  by  breaking the fieldset
+               input- 15+
+                    text ,number,email,password,radio,checkbox,data,datetime-local,time.
+                    month,week,file,search,color,tel(deprecated),range,submit,reset,hidden,images,url
+                 label- add the label
+                 select- dropdown single,multiple
+                 textarea- multi line input
+                 button
+   -->
+                

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>range input</h1>
+    <form action="">
+        <label for="">range input</label>
+        <input type="range" name="price" id="price" value="10" min="0" max="100"
+        style="width: 100%;" onchange="handler(event)">
+    </form>
+
+    <h3 id="output"></h3>
+
+    <script>
+        let pr = document.getElementById("price")
+        let out = document.getElementById("output")
+
+        function  handler(){
+            out.innerText = pr.value;
+        }
+        handler()
+    </script>   
+</body>
+</html>

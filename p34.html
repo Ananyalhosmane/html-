@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .can{
+            height:400px;
+            width:400px;
+            border:2px solid #222;
+        }
+    </style>
+</head>
+<body>
+    <h1>canvas tag</h1>
+    <p>create 2d graphics</p>
+    <canvas id="board" class="can"></canvas>
+    <script>
+        let canv = document.getElementById("board")
+        let ctx = canv.getContext("2d")
+            ctx.fillStyle = "orange"
+            ctx.fillRect(30,40,100,60)
+    </script>
+</body>
+</html>

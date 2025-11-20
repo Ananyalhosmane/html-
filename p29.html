@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>progress element</h1>
+    <p> downloading , uploading , installation of any contenets</p>
+    <progress id="pro" style ="width:60%;" value="0" min="0" max="100"></progress>
+    <h3 id="output"></h3>
+    <script>
+        let pg = document.getElementById("pro")
+        let out= document.getElementById("output")
+        let x= 0
+         function handleProgress() {
+            if(x<= 100) {
+                x+= 1;
+                pg.value= x;
+                out.innerText = `downloading in progress ... ${x}%`;
+            } else {
+                out.innerText = `Download complete`;
+            }
+         }
+
+         setInterval(handleProgress,100)
+    </script>
+</body>
+</html>
